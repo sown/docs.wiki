@@ -1,0 +1,1 @@
+This page will explain the various steps to setup an new guest VM on one of SOWN's VM hosts (VMS-B32-1 or VMS-B53-1).
