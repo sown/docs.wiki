@@ -9,6 +9,7 @@ You can get a serial console with:
 ```
 console com2
 ```
+To exit the serial console, use control + `\`.
 
 And powercycle the machine with:
 ```
