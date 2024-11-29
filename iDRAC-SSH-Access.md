@@ -11,6 +11,28 @@ console com2
 ```
 To exit the serial console, use control + `\`.
 
+Useful shortcuts over serial:
+```
+KEY MAPPING FOR CONSOLE REDIRECTION:
+
+Use the <ESC><1> key sequence for <F1>
+Use the <ESC><2> key sequence for <F2>
+Use the <ESC><3> key sequence for <F3>
+Use the <ESC><0> key sequence for <F10>
+Use the <ESC><!> key sequence for <F11>
+Use the <ESC><@> key sequence for <F12>
+
+Use the <ESC><Ctrl><M> key sequence for <Ctrl><M>
+Use the <ESC><Ctrl><H> key sequence for <Ctrl><H>
+Use the <ESC><Ctrl><I> key sequence for <Ctrl><I>
+Use the <ESC><Ctrl><J> key sequence for <Ctrl><J>
+
+Use the <ESC><X><X> key sequence for <Alt><x>, where x is any letter
+key, and X is the upper case of that key
+
+Use the <ESC><R><ESC><r><ESC><R> key sequence for <Ctrl><Alt><Del>
+```
+
 And powercycle the machine with:
 ```
 racadm serveraction powercycle
